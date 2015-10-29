@@ -3,7 +3,7 @@ Para el uso de registros utilizaremos la convención utilizada en el compilador 
 * **R0** En el caso de utilizar este registro, debe tenerse en cuenta que puede ser alterado por cualquier subrutina ya que es la salida de ciertas instrucciones especiales, por lo que debe guardarse y restaurarse cada vez que se llama a una subrutina y al comienzo y final de estas.
 
 Ej:
-`LDI R0, 0x0F
+`LDI R0, 0x0F\n
     PUSH R0
     CALL SUBRUTINA
     POP R0
