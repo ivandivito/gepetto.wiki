@@ -5,17 +5,17 @@ Para el uso de registros utilizaremos la convención utilizada en el compilador 
 Ej:
 `
     LDI R0, 0x0F
-    ----
+    
     PUSH R0
     CALL SUBRUTINA
     POP R0
 
-------
+
 
 SUBRUTINA:
     PUSH R0
 
-    ------
+    
 
     POP R0
     RET
