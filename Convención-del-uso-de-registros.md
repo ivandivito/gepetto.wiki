@@ -2,7 +2,7 @@ Para el uso de registros utilizaremos la convención utilizada en el compilador 
 
 * **R0** En el caso de utilizar este registro, debe tenerse en cuenta que puede ser alterado por cualquier subrutina ya que es la salida de ciertas instrucciones especiales, por lo que debe guardarse y restaurarse cada vez que se llama a una subrutina y al comienzo y final de estas.
 
-Ej:
+Ejemplo:
 
         ; Utiliza R0
         ----
@@ -22,7 +22,7 @@ Ej:
 
 * **R1** Este registro debe contener todos zeros al momento de llamar una subrutina, por lo que debe guardarse y limpiarse si se lo utiliza.
 
-Ej:
+Ejemplo:
 
         ;Utiliza R1
         ----
@@ -42,7 +42,7 @@ Ej:
 
 * **R2-R17, R28, R29** Estos registros son de libre uso, en el caso de llamar una subrutina deben guardarse previamente ya que la subrutina puede utilizar estos registros.
 
-Ej:
+Ejemplo:
 
         ;Utiliza R10
         ----
@@ -60,7 +60,7 @@ Ej:
 
 * **R18-R27, R30, R31** Estos registros deben guardarse en el caso de utilizarse al comenzar la subrutina, garantizando que el valor no se altere.
 
-Ej:
+Ejemplo:
 
         ;Utiliza R20
         ----
